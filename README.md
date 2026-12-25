@@ -1,0 +1,7 @@
+# Vision House Connect
+Page indépendante des QR codes d'étiquettes, dans thibautgrc-max/vision. Aucun lien vers le tunnel n'est inventé; le dépôt visionhouse n'est pas modifié.
+- Configurer les URL officielles TikTok et Whatnot dans qr-config.js; shop est facultatif et doit être un HTTPS absolu sur un autre site.
+- L'adresse candidate est https://vision-three-sepia.vercel.app/ . Préférer un domaine propriétaire validé avant toute impression en masse.
+- En local : npm ci, npm test, npm run build. Sur Vercel, le build échoue tant que ready=false. La branche draft-qr-connect ne déclenche pas de déploiement automatique. Ne fusionner/publier qu'après validation; le catalogue précédent reste récupérable dans l'historique Git.
+- Le QR encode uniquement l'adresse permanente. Modifier les destinations dans qr-config.js, jamais le QR imprimé.
+- Statistiques facultatives : base PostgreSQL indépendante, migration 002, variables QR_ANALYTICS_ENABLED=1, QR_ANALYTICS_DATABASE_URL, QR_PUBLIC_ORIGIN (origine HTTPS), QR_STATS_TOKEN (secret robuste de 32 octets minimum). Activer analytics:true uniquement après configuration de production. GET /api/qr-analytics avec Authorization: Bearer <secret> donne les agrégats. 90 jours, aucun cookie ou identifiant, pas de suivi publicitaire. La mesure compte les visites, pas les scans uniques. Prévoir protection anti-abus et purge périodique, et vérifier les logs de l'hébergeur.
