@@ -1,94 +1,49 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#090a0d">
-  <meta name="description" content="Vision House Club. Rejoignez le futur du média shopping sur TikTok et Whatnot.">
-  <title>Vision House Club — Le futur du média shopping</title>
-  <link rel="icon" type="image/webp" href="/assets/logo-mobile.webp">
-  <link rel="stylesheet" href="/qr-live.css">
-  <script type="module" src="/qr-live.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Rejoignez le futur du média shopping. Suivez Vision House sur TikTok et Whatnot.">
+<title>Vision House Club — Rejoignez le futur du média shopping</title>
+<link rel="icon" type="image/webp" href="/assets/logo-mobile.webp">
+<link rel="stylesheet" href="/qr-live.css">
+<script type="module" src="/qr-live.js"></script>
 </head>
 <body>
-  <div class="atmosphere" aria-hidden="true">
-    <div class="sky-glow"></div><div class="stage-grid"></div><div class="light-beam beam-left"></div><div class="light-beam beam-right"></div>
-    <div class="particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  </div>
-  <div class="shell">
-    <header class="topbar">
-      <a class="wordmark" href="/" aria-label="Vision House Club, accueil"><span>VISION HOUSE</span><span class="club-label">CLUB</span></a>
-      <a class="program-link" href="#live-center">Live Center <span aria-hidden="true">↓</span></a>
-    </header>
-    <main>
-      <div class="launch">
-        <section class="hero" aria-labelledby="main-title">
-          <div class="lens" aria-hidden="true">
-            <div class="lens-halo"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="lens-ring"></div>
-            <img class="logo" src="/assets/logo-mobile.webp" alt="" width="212" height="212" fetchpriority="high">
-            <div class="lens-light"></div>
-          </div>
-          <div class="hero-copy">
-            <h1 id="main-title">Rejoignez le futur du <em>Média shopping.</em></h1>
-            <p>Plus qu'un shopping. Une expérience.<br class="desktop-break"> Une communauté. Une nouvelle vision.</p>
-          </div>
-        </section>
-        <section class="community" aria-labelledby="community-title">
-          <h2 id="community-title">Rejoignez la communauté</h2>
-          <nav class="destinations" aria-label="Nos plateformes officielles">
-            <a class="destination tiktok" id="tiktok" aria-disabled="true">
-              <img class="platform-logo" src="/assets/tiktok.png" alt="" width="56" height="56">
-              <span class="link-copy"><strong>TikTok</strong><small>Découvrez nos collections et ventes en direct.</small></span>
-              <span class="arrow" aria-hidden="true">↗</span>
-            </a>
-            <a class="destination whatnot" id="whatnot" aria-disabled="true">
-              <img class="platform-logo" src="/assets/whatnot.png" alt="" width="56" height="56">
-              <span class="link-copy"><strong>Whatnot</strong><small>Participez à nos enchères et événements.</small></span>
-              <span class="arrow" aria-hidden="true">↗</span>
-            </a>
-            <a class="destination shop" id="shop" aria-disabled="true" hidden>
-              <span class="shop-logo" aria-hidden="true">VH</span>
-              <span class="link-copy"><strong>Commander un article</strong><small>Accéder à notre boutique live</small></span><span class="arrow" aria-hidden="true">↗</span>
-            </a>
-          </nav>
-        </section>
-      </div>
-      <section class="live-center panel" id="live-center" aria-labelledby="schedule-title">
-        <div class="section-header">
-          <div class="section-icon" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-          <div><h2 id="schedule-title">Live Center</h2><p>Notre programmation en direct</p></div>
-        </div>
-        <div id="broadcast" class="broadcast" hidden></div>
-        <div id="next-live" class="next-live" hidden>
-          <div class="next-caption">Prochain live confirmé</div>
-          <h3 id="next-title"></h3>
-          <time id="next-date"></time>
-          <div class="countdown" id="countdown" aria-label="Temps avant le prochain live" role="timer">
-            <div><strong id="cd-days">00</strong><span>jours</span></div>
-            <div><strong id="cd-hours">00</strong><span>heures</span></div>
-            <div><strong id="cd-minutes">00</strong><span>min</span></div>
-            <div><strong id="cd-seconds">00</strong><span>sec</span></div>
-          </div>
-        </div>
-        <p id="schedule-empty" class="empty-state">Aucun prochain live annoncé pour le moment. Suivez-nous sur TikTok et Whatnot pour découvrir nos prochaines dates.</p>
-        <ul class="schedule-list" id="schedule-list" hidden aria-label="Calendrier des lives"></ul>
-      </section>
-      <section class="panel editorial" id="collections" aria-labelledby="collections-title" hidden>
-        <h2 id="collections-title">Nos prochaines collections</h2><div class="editorial-list" id="collection-list"></div>
-      </section>
-      <section class="panel editorial" id="news" aria-labelledby="news-title" hidden>
-        <h2 id="news-title">Actualités du Club</h2><div class="editorial-list" id="news-list"></div>
-      </section>
-      <section class="club-invite" id="club-invite" aria-labelledby="club-title" hidden>
-        <div><h2 id="club-title">L'aventure se partage.</h2><p>Invitez vos proches à rejoindre Vision House.</p></div>
-        <button id="share-club" class="share-button" hidden><span aria-hidden="true">↗</span> Partager le Club</button>
-        <p class="share-status" id="share-status" role="status" hidden></p>
-      </section>
-    </main>
-    <footer>
-      <span class="footer-brand">VISION HOUSE <span>CLUB</span></span>
-      <details><summary>Confidentialité</summary><p>Si la mesure d’audience est activée, seuls des compteurs journaliers de visites et de clics sont enregistrés, sans cookie, identifiant de visiteur ni profil publicitaire. Les signaux GPC et DNT sont respectés. L’hébergeur peut conserver des journaux techniques. Les plateformes externes appliquent leurs propres politiques.</p></details>
-    </footer>
-  </div>
+<main class="shell">
+  <header class="hero">
+    <img class="logo" src="/assets/logo-mobile.webp" alt="Vision House" width="184" height="184" fetchpriority="high">
+    <p class="club-name">Vision House Club</p>
+    <div class="rule" aria-hidden="true"></div>
+    <h1>Rejoignez le futur du <em>Média shopping.</em></h1>
+    <p>Découvrez nos collections, nos ventes en direct et nos enchères exclusives.</p>
+  </header>
+  <nav class="destinations" aria-label="Rejoindre Vision House">
+    <a class="destination tiktok" id="tiktok" aria-disabled="true">
+      <img class="platform-logo" src="/assets/tiktok.png" alt="" width="68" height="68">
+      <span class="link-copy"><strong>TikTok</strong><small>@visionhouse.fr · Ventes en direct</small></span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="destination whatnot" id="whatnot" aria-disabled="true">
+      <img class="platform-logo" src="/assets/whatnot.png" alt="" width="68" height="68">
+      <span class="link-copy"><strong>Whatnot</strong><small>Rejoindre nos enchères en live</small></span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="destination shop" id="shop" aria-disabled="true" hidden>
+      <span class="shop-logo" aria-hidden="true">VH</span>
+      <span class="link-copy"><strong>Commander un article</strong><small>Accéder à notre boutique live</small></span><span class="arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+  <section class="schedule" aria-labelledby="schedule-title">
+    <div class="schedule-top"><span class="schedule-dot" aria-hidden="true"></span><h2 id="schedule-title">Prochains lives</h2></div>
+    <p id="schedule-empty">Retrouvez nos prochaines dates sur TikTok et Whatnot.</p>
+    <ul id="schedule-list" hidden></ul>
+  </section>
+  <footer>
+    <p>Merci de faire partie de l'aventure.</p>
+    <details><summary>Confidentialité</summary><p>Si la mesure d’audience est activée, seuls des compteurs journaliers de visites et de clics sont enregistrés, sans cookie, identifiant de visiteur ni profil publicitaire. Les signaux GPC et DNT sont respectés. L’hébergeur peut conserver des journaux techniques. Les plateformes externes appliquent leurs propres politiques.</p></details>
+  </footer>
+</main>
 </body>
 </html>

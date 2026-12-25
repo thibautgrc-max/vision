@@ -1,5 +1,5 @@
-// Ne modifier l'origine qu'après validation du domaine et des QR imprimés.
-// Contenu éditorial : voir README.md. Les tableaux vides restent invisibles.
+// Modifier les destinations ici sans changer le QR code imprimé.
+// Publication validée par Vision House.
 export const config = Object.freeze({
   ready: true,
   canonicalOrigin: "https://vision-three-sepia.vercel.app",
@@ -7,8 +7,5 @@ export const config = Object.freeze({
   whatnot: "https://www.whatnot.com/s/d2ly9Qel",
   shop: null,
   analytics: false,
-  upcoming: [],
-  broadcast: null,
-  collections: [],
-  news: []
+  upcoming: []
 });
